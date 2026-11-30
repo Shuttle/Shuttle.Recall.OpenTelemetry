@@ -1,5 +1,7 @@
 # OpenTelemetry
 
+> **This repository has been archived.** Its source has been merged into the [Shuttle.Recall](https://github.com/Shuttle/Shuttle.Recall) mono-repo and is no longer maintained here.
+
 Adds OpenTelemetry-compatible metrics and distributed tracing to Shuttle.Recall by observing the events already exposed on `RecallOptions` — no changes are required to your event handlers or projections.
 
 This package is scoped to Recall-domain telemetry only (event envelopes, trace-context propagation, per-event spans). Pipeline-level instrumentation (execution duration, stage/event timing, failure counts) is already covered by [`Shuttle.Pipelines.OpenTelemetry`](https://github.com/shuttle/Shuttle.Pipelines.OpenTelemetry), which observes the generic events on `PipelineOptions` that every Recall pipeline raises — add it alongside this package rather than duplicating that here.
